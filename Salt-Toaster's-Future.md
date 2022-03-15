@@ -49,14 +49,14 @@
 -   Known failures can be ignored
 -   Broken tests (don&rsquo;t run for whatever reason) can be skipped
 -   Cross-distro tests (&ldquo;suse.test&rdquo;) that run a master, some minions with different Salt versions and operating systems
--   Test environment (e.g. containers or VMs) can be adjusted/extended easily, also by newcomers
+-   Test environment can be adjusted/extended easily, also by newcomers
 -   Salt and dependencies are installed from repositories
 -   Modular architecture
 
 
 ## Nice-to-have Features
 
--   Unified CLI for updating the test enviroment, executing the tests
+-   Unified CLI for updating the test environment, executing the tests
 -   Configuration file that defines which tests to run on what operating systems etc.
 -   Run tests on changed code only
 
@@ -64,4 +64,5 @@
 # Architecture
 
 - Implemented using Python, Go and/or Rust
+- Containers for different operating systems
 
